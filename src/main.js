@@ -1,4 +1,12 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+import router from './router'
+import PrimeVue from 'primevue/config';
 
-createApp(App).mount('#app')
+import "primeflex/primeflex.css";
+import "primeicons/primeicons.css";
+
+const app = createApp(App);
+app.use(router);
+app.use(PrimeVue);
+app.mount('#app');
